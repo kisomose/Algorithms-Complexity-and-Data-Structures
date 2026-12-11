@@ -1,0 +1,559 @@
+{
+  "exp1_shortest_path": {
+    "scaling": [
+      {
+        "num_nodes": 50,
+        "num_directed_edges": 186,
+        "dijkstra_mean_ms": 0.2001,
+        "astar_mean_ms": 0.2592,
+        "speedup_astar_vs_dijkstra": 0.77,
+        "dijkstra_mean_expanded": 25.6,
+        "astar_mean_expanded": 17.5,
+        "expansion_reduction_pct": 31.6,
+        "adj_list_mem_mb": 0.076,
+        "adj_matrix_mem_mb": 0.027,
+        "kdtree_build_ms": 0.293,
+        "kdtree_query_ms": 0.1105
+      },
+      {
+        "num_nodes": 200,
+        "num_directed_edges": 844,
+        "dijkstra_mean_ms": 0.435,
+        "astar_mean_ms": 0.4506,
+        "speedup_astar_vs_dijkstra": 0.97,
+        "dijkstra_mean_expanded": 95.8,
+        "astar_mean_expanded": 54.7,
+        "expansion_reduction_pct": 42.9,
+        "adj_list_mem_mb": 0.315,
+        "adj_matrix_mem_mb": 0.342,
+        "kdtree_build_ms": 0.978,
+        "kdtree_query_ms": 0.0752
+      },
+      {
+        "num_nodes": 500,
+        "num_directed_edges": 2188,
+        "dijkstra_mean_ms": 1.1221,
+        "astar_mean_ms": 1.1486,
+        "speedup_astar_vs_dijkstra": 0.98,
+        "dijkstra_mean_expanded": 237.6,
+        "astar_mean_expanded": 146.5,
+        "expansion_reduction_pct": 38.3,
+        "adj_list_mem_mb": 0.769,
+        "adj_matrix_mem_mb": 2.005,
+        "kdtree_build_ms": 1.975,
+        "kdtree_query_ms": 0.122
+      },
+      {
+        "num_nodes": 1000,
+        "num_directed_edges": 4400,
+        "dijkstra_mean_ms": 2.4408,
+        "astar_mean_ms": 2.1726,
+        "speedup_astar_vs_dijkstra": 1.12,
+        "dijkstra_mean_expanded": 496.8,
+        "astar_mean_expanded": 273.6,
+        "expansion_reduction_pct": 44.9,
+        "adj_list_mem_mb": 1.558,
+        "adj_matrix_mem_mb": 7.841,
+        "kdtree_build_ms": 4.53,
+        "kdtree_query_ms": 0.1165
+      },
+      {
+        "num_nodes": 2500,
+        "num_directed_edges": 11164,
+        "dijkstra_mean_ms": 7.3621,
+        "astar_mean_ms": 7.6738,
+        "speedup_astar_vs_dijkstra": 0.96,
+        "dijkstra_mean_expanded": 1300,
+        "astar_mean_expanded": 824.9,
+        "expansion_reduction_pct": 36.5,
+        "adj_list_mem_mb": 3.896,
+        "adj_matrix_mem_mb": 48.223,
+        "kdtree_build_ms": 14.442,
+        "kdtree_query_ms": 0.1437
+      },
+      {
+        "num_nodes": 5000,
+        "num_directed_edges": 22396,
+        "dijkstra_mean_ms": 16.5152,
+        "astar_mean_ms": 13.8409,
+        "speedup_astar_vs_dijkstra": 1.19,
+        "dijkstra_mean_expanded": 2117.1,
+        "astar_mean_expanded": 1201.0,
+        "expansion_reduction_pct": 43.3,
+        "adj_list_mem_mb": 7.818,
+        "adj_matrix_mem_mb": 762.939,
+        "kdtree_build_ms": 36.106,
+        "kdtree_query_ms": 0.17
+      }
+    ],
+    "floyd_warshall": [
+      {
+        "num_nodes": 50,
+        "floyd_warshall_ms": 9.81
+      },
+      {
+        "num_nodes": 100,
+        "floyd_warshall_ms": 60.57
+      },
+      {
+        "num_nodes": 150,
+        "floyd_warshall_ms": 187.6
+      },
+      {
+        "num_nodes": 200,
+        "floyd_warshall_ms": 528.29
+      },
+      {
+        "num_nodes": 250,
+        "floyd_warshall_ms": 1023.25
+      }
+    ]
+  },
+  "exp2_dynamic_rerouting": {
+    "network_nodes": 1500,
+    "active_routes": 120,
+    "results": [
+      {
+        "closure_rate_pct": 1.0,
+        "closed_roads": 33,
+        "affected_routes": 26,
+        "affected_pct": 21.7,
+        "unreachable_routes": 0,
+        "full_recompute_ms": 728.23,
+        "incremental_astar_ms": 145.34,
+        "localized_repair_ms": 47.86,
+        "speedup_inc_vs_full": 5.01,
+        "speedup_loc_vs_full": 15.21,
+        "localized_cost_overhead_pct": 1.18
+      },
+      {
+        "closure_rate_pct": 3.0,
+        "closed_roads": 100,
+        "affected_routes": 59,
+        "affected_pct": 49.2,
+        "unreachable_routes": 0,
+        "full_recompute_ms": 698.52,
+        "incremental_astar_ms": 389.23,
+        "localized_repair_ms": 229.91,
+        "speedup_inc_vs_full": 1.79,
+        "speedup_loc_vs_full": 3.04,
+        "localized_cost_overhead_pct": 1.27
+      },
+      {
+        "closure_rate_pct": 5.0,
+        "closed_roads": 167,
+        "affected_routes": 61,
+        "affected_pct": 50.8,
+        "unreachable_routes": 0,
+        "full_recompute_ms": 676.35,
+        "incremental_astar_ms": 258.71,
+        "localized_repair_ms": 174.58,
+        "speedup_inc_vs_full": 2.61,
+        "speedup_loc_vs_full": 3.87,
+        "localized_cost_overhead_pct": 2.08
+      },
+      {
+        "closure_rate_pct": 10.0,
+        "closed_roads": 334,
+        "affected_routes": 97,
+        "affected_pct": 80.8,
+        "unreachable_routes": 0,
+        "full_recompute_ms": 595.55,
+        "incremental_astar_ms": 562.39,
+        "localized_repair_ms": 334.15,
+        "speedup_inc_vs_full": 1.06,
+        "speedup_loc_vs_full": 1.78,
+        "localized_cost_overhead_pct": 1.79
+      },
+      {
+        "closure_rate_pct": 15.0,
+        "closed_roads": 501,
+        "affected_routes": 110,
+        "affected_pct": 91.7,
+        "unreachable_routes": 0,
+        "full_recompute_ms": 537.38,
+        "incremental_astar_ms": 536.28,
+        "localized_repair_ms": 351.61,
+        "speedup_inc_vs_full": 1.0,
+        "speedup_loc_vs_full": 1.53,
+        "localized_cost_overhead_pct": 2.86
+      },
+      {
+        "closure_rate_pct": 20.0,
+        "closed_roads": 668,
+        "affected_routes": 116,
+        "affected_pct": 96.7,
+        "unreachable_routes": 1,
+        "full_recompute_ms": 601.58,
+        "incremental_astar_ms": 532.16,
+        "localized_repair_ms": 422.95,
+        "speedup_inc_vs_full": 1.13,
+        "speedup_loc_vs_full": 1.42,
+        "localized_cost_overhead_pct": 3.34
+      }
+    ]
+  },
+  "exp3_multistop_planning": {
+    "tsp_scaling": [
+      {
+        "k_stops": 4,
+        "held_karp_ms": 0.055,
+        "branch_bound_ms": 0.1,
+        "nn_2opt_ms": 0.054,
+        "multistart_2opt_ms": 0.524,
+        "exact_cost_min": 1514.26,
+        "nn_2opt_cost_min": 1514.26,
+        "multistart_cost_min": 1514.26,
+        "nn_2opt_gap_pct": 0.0,
+        "multistart_gap_pct": 0.0
+      },
+      {
+        "k_stops": 6,
+        "held_karp_ms": 0.206,
+        "branch_bound_ms": 0.363,
+        "nn_2opt_ms": 0.136,
+        "multistart_2opt_ms": 2.057,
+        "exact_cost_min": 2012.5,
+        "nn_2opt_cost_min": 2012.5,
+        "multistart_cost_min": 2012.5,
+        "nn_2opt_gap_pct": 0.0,
+        "multistart_gap_pct": 0.0
+      },
+      {
+        "k_stops": 8,
+        "held_karp_ms": 1.352,
+        "branch_bound_ms": 1.675,
+        "nn_2opt_ms": 0.195,
+        "multistart_2opt_ms": 4.35,
+        "exact_cost_min": 2794.03,
+        "nn_2opt_cost_min": 2825.26,
+        "multistart_cost_min": 2794.03,
+        "nn_2opt_gap_pct": 1.12,
+        "multistart_gap_pct": 0.0
+      },
+      {
+        "k_stops": 10,
+        "held_karp_ms": 6.329,
+        "branch_bound_ms": 10.57,
+        "nn_2opt_ms": 0.33,
+        "multistart_2opt_ms": 6.954,
+        "exact_cost_min": 2630.8,
+        "nn_2opt_cost_min": 2637.98,
+        "multistart_cost_min": 2630.8,
+        "nn_2opt_gap_pct": 0.27,
+        "multistart_gap_pct": 0.0
+      },
+      {
+        "k_stops": 12,
+        "held_karp_ms": 31.896,
+        "branch_bound_ms": 66.57,
+        "nn_2opt_ms": 0.614,
+        "multistart_2opt_ms": 9.21,
+        "exact_cost_min": 2957.58,
+        "nn_2opt_cost_min": 3023.16,
+        "multistart_cost_min": 2957.58,
+        "nn_2opt_gap_pct": 2.22,
+        "multistart_gap_pct": 0.0
+      },
+      {
+        "k_stops": 14,
+        "held_karp_ms": 260.101,
+        "branch_bound_ms": null,
+        "nn_2opt_ms": 0.977,
+        "multistart_2opt_ms": 20.186,
+        "exact_cost_min": 3012.06,
+        "nn_2opt_cost_min": 3014.67,
+        "multistart_cost_min": 3012.06,
+        "nn_2opt_gap_pct": 0.09,
+        "multistart_gap_pct": 0.0
+      },
+      {
+        "k_stops": 18,
+        "held_karp_ms": null,
+        "branch_bound_ms": null,
+        "nn_2opt_ms": 2.99,
+        "multistart_2opt_ms": 51.12,
+        "exact_cost_min": null,
+        "nn_2opt_cost_min": 3453.83,
+        "multistart_cost_min": 3405.06,
+        "nn_2opt_gap_pct": null,
+        "multistart_gap_pct": null
+      },
+      {
+        "k_stops": 25,
+        "held_karp_ms": null,
+        "branch_bound_ms": null,
+        "nn_2opt_ms": 7.67,
+        "multistart_2opt_ms": 121.782,
+        "exact_cost_min": null,
+        "nn_2opt_cost_min": 4023.16,
+        "multistart_cost_min": 3840.68,
+        "nn_2opt_gap_pct": null,
+        "multistart_gap_pct": null
+      },
+      {
+        "k_stops": 35,
+        "held_karp_ms": null,
+        "branch_bound_ms": null,
+        "nn_2opt_ms": 15.496,
+        "multistart_2opt_ms": 315.122,
+        "exact_cost_min": null,
+        "nn_2opt_cost_min": 4824.18,
+        "multistart_cost_min": 4644.6,
+        "nn_2opt_gap_pct": null,
+        "multistart_gap_pct": null
+      }
+    ],
+    "knapsack": [
+      {
+        "num_items": 15,
+        "capacity_kg": 800,
+        "dp_ms": 2.893,
+        "greedy_ms": 0.0667,
+        "dp_utility": 1892,
+        "greedy_utility": 1833,
+        "greedy_optimality_loss_pct": 3.12
+      },
+      {
+        "num_items": 30,
+        "capacity_kg": 800,
+        "dp_ms": 5.588,
+        "greedy_ms": 0.0464,
+        "dp_utility": 2130,
+        "greedy_utility": 2123,
+        "greedy_optimality_loss_pct": 0.33
+      },
+      {
+        "num_items": 60,
+        "capacity_kg": 800,
+        "dp_ms": 13.683,
+        "greedy_ms": 0.0811,
+        "dp_utility": 3169,
+        "greedy_utility": 3124,
+        "greedy_optimality_loss_pct": 1.42
+      },
+      {
+        "num_items": 120,
+        "capacity_kg": 800,
+        "dp_ms": 26.844,
+        "greedy_ms": 0.1576,
+        "dp_utility": 4291,
+        "greedy_utility": 4291,
+        "greedy_optimality_loss_pct": 0.0
+      }
+    ]
+  },
+  "exp4_allocation_fairness": {
+    "results": [
+      {
+        "num_incidents": 20,
+        "num_units": 44,
+        "high_severity_count": 9,
+        "eros_high_sev_served_pct": 100.0,
+        "fifo_high_sev_served_pct": 100.0,
+        "eros_priority_value_served": 1141.7,
+        "fifo_priority_value_served": 1141.7,
+        "priority_value_gain_pct": 0.0,
+        "eros_high_sev_mean_eta_min": 218.28,
+        "fifo_high_sev_mean_eta_min": 250.13,
+        "eros_total_served": 20,
+        "fifo_total_served": 20
+      },
+      {
+        "num_incidents": 40,
+        "num_units": 44,
+        "high_severity_count": 18,
+        "eros_high_sev_served_pct": 83.3,
+        "fifo_high_sev_served_pct": 72.2,
+        "eros_priority_value_served": 1672.5,
+        "fifo_priority_value_served": 1585.9,
+        "priority_value_gain_pct": 5.5,
+        "eros_high_sev_mean_eta_min": 189.21,
+        "fifo_high_sev_mean_eta_min": 304.15,
+        "eros_total_served": 27,
+        "fifo_total_served": 27
+      },
+      {
+        "num_incidents": 60,
+        "num_units": 44,
+        "high_severity_count": 26,
+        "eros_high_sev_served_pct": 73.1,
+        "fifo_high_sev_served_pct": 50.0,
+        "eros_priority_value_served": 1862.0,
+        "fifo_priority_value_served": 1617.5,
+        "priority_value_gain_pct": 15.1,
+        "eros_high_sev_mean_eta_min": 155.89,
+        "fifo_high_sev_mean_eta_min": 265.45,
+        "eros_total_served": 28,
+        "fifo_total_served": 27
+      },
+      {
+        "num_incidents": 80,
+        "num_units": 44,
+        "high_severity_count": 41,
+        "eros_high_sev_served_pct": 61.0,
+        "fifo_high_sev_served_pct": 36.6,
+        "eros_priority_value_served": 2068.8,
+        "fifo_priority_value_served": 1626.9,
+        "priority_value_gain_pct": 27.2,
+        "eros_high_sev_mean_eta_min": 256.9,
+        "fifo_high_sev_mean_eta_min": 287.58,
+        "eros_total_served": 30,
+        "fifo_total_served": 26
+      },
+      {
+        "num_incidents": 100,
+        "num_units": 44,
+        "high_severity_count": 48,
+        "eros_high_sev_served_pct": 52.1,
+        "fifo_high_sev_served_pct": 27.1,
+        "eros_priority_value_served": 2122.4,
+        "fifo_priority_value_served": 1993.4,
+        "priority_value_gain_pct": 6.5,
+        "eros_high_sev_mean_eta_min": 244.52,
+        "fifo_high_sev_mean_eta_min": 253.53,
+        "eros_total_served": 30,
+        "fifo_total_served": 32
+      },
+      {
+        "num_incidents": 120,
+        "num_units": 44,
+        "high_severity_count": 55,
+        "eros_high_sev_served_pct": 43.6,
+        "fifo_high_sev_served_pct": 23.6,
+        "eros_priority_value_served": 2002.5,
+        "fifo_priority_value_served": 1715.1,
+        "priority_value_gain_pct": 16.8,
+        "eros_high_sev_mean_eta_min": 252.83,
+        "fifo_high_sev_mean_eta_min": 275.84,
+        "eros_total_served": 29,
+        "fifo_total_served": 29
+      }
+    ]
+  },
+  "exp5_parallel_and_uncertainty": {
+    "cpu_count_detected": 8,
+    "parallel_scaling": [
+      {
+        "workers": 1,
+        "prewarmed_ms": 2199.09,
+        "throughput_qps": 181.9,
+        "speedup": 1.0,
+        "efficiency_pct": 100.0
+      },
+      {
+        "workers": 2,
+        "prewarmed_ms": 1366.32,
+        "throughput_qps": 292.8,
+        "speedup": 1.61,
+        "efficiency_pct": 80.5
+      },
+      {
+        "workers": 4,
+        "prewarmed_ms": 2421.35,
+        "throughput_qps": 165.2,
+        "speedup": 0.91,
+        "efficiency_pct": 22.7
+      },
+      {
+        "workers": 6,
+        "prewarmed_ms": 3067.83,
+        "throughput_qps": 130.4,
+        "speedup": 0.72,
+        "efficiency_pct": 11.9
+      },
+      {
+        "workers": 8,
+        "prewarmed_ms": 5889.25,
+        "throughput_qps": 67.9,
+        "speedup": 0.37,
+        "efficiency_pct": 4.7
+      }
+    ],
+    "cold_start_ms_at_p": {
+      "workers": 4,
+      "cold_ms": 3399.34
+    },
+    "monte_carlo_corridors": [
+      {
+        "corridor": "Mulago -> Kasese",
+        "det_nominal_min": 305.7,
+        "risk_nominal_min": 314.9,
+        "det_mean_min": 409.8,
+        "risk_mean_min": 391.9,
+        "det_p95_min": 617.7,
+        "risk_p95_min": 574.5,
+        "det_ontime_pct": 37.3,
+        "risk_ontime_pct": 49.9,
+        "det_washout_fail_pct": 29.6,
+        "risk_washout_fail_pct": 15.3
+      },
+      {
+        "corridor": "Namanve -> Bududa",
+        "det_nominal_min": 240.8,
+        "risk_nominal_min": 246.6,
+        "det_mean_min": 348.6,
+        "risk_mean_min": 331.6,
+        "det_p95_min": 522.7,
+        "risk_p95_min": 464.0,
+        "det_ontime_pct": 30.7,
+        "risk_ontime_pct": 33.7,
+        "det_washout_fail_pct": 22.8,
+        "risk_washout_fail_pct": 24.2
+      },
+      {
+        "corridor": "Kampala -> Bwaise",
+        "det_nominal_min": 11.9,
+        "risk_nominal_min": 11.9,
+        "det_mean_min": 18.5,
+        "risk_mean_min": 18.5,
+        "det_p95_min": 29.8,
+        "risk_p95_min": 29.8,
+        "det_ontime_pct": 30.3,
+        "risk_ontime_pct": 30.3,
+        "det_washout_fail_pct": 14.4,
+        "risk_washout_fail_pct": 14.4
+      },
+      {
+        "corridor": "Jinja -> Mbale",
+        "det_nominal_min": 134.6,
+        "risk_nominal_min": 140.4,
+        "det_mean_min": 181.2,
+        "risk_mean_min": 163.7,
+        "det_p95_min": 326.9,
+        "risk_p95_min": 253.4,
+        "det_ontime_pct": 56.9,
+        "risk_ontime_pct": 66.3,
+        "det_washout_fail_pct": 8.0,
+        "risk_washout_fail_pct": 7.6
+      },
+      {
+        "corridor": "Nakawa -> Masaka",
+        "det_nominal_min": 119.9,
+        "risk_nominal_min": 119.9,
+        "det_mean_min": 159.3,
+        "risk_mean_min": 159.3,
+        "det_p95_min": 308.6,
+        "risk_p95_min": 308.6,
+        "det_ontime_pct": 61.0,
+        "risk_ontime_pct": 61.0,
+        "det_washout_fail_pct": 8.6,
+        "risk_washout_fail_pct": 8.6
+      },
+      {
+        "corridor": "Namanve -> Gulu",
+        "det_nominal_min": 284.6,
+        "risk_nominal_min": 284.6,
+        "det_mean_min": 327.8,
+        "risk_mean_min": 327.8,
+        "det_p95_min": 471.5,
+        "risk_p95_min": 471.5,
+        "det_ontime_pct": 63.8,
+        "risk_ontime_pct": 63.8,
+        "det_washout_fail_pct": 20.8,
+        "risk_washout_fail_pct": 20.8
+      }
+    ]
+  },
+  "total_benchmark_wall_time_sec": 124.48
+}

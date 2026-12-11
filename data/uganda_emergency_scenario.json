@@ -1,0 +1,1535 @@
+{
+  "metadata": {
+    "dataset_type": "SYNTHETIC_OPERATIONAL_MODEL",
+    "region": "Uganda (National Corridors + Greater Kampala)",
+    "description": "Synthetic emergency transport network anchored to real WGS84 coordinates of Ugandan hubs, referral hospitals, depots, and known flood/landslide corridors.",
+    "num_nodes": 28,
+    "num_directed_edges": 80,
+    "num_incidents": 7,
+    "num_response_units": 18
+  },
+  "nodes": [
+    {
+      "node_id": "KLA_CEN",
+      "name": "Kampala Central (NECOC HQ)",
+      "lat": 0.3136,
+      "lon": 32.5811,
+      "node_type": "response_station",
+      "district": "Kampala",
+      "capacity": 0
+    },
+    {
+      "node_id": "MULAGO",
+      "name": "Mulago National Referral Hospital",
+      "lat": 0.3382,
+      "lon": 32.5768,
+      "node_type": "hospital",
+      "district": "Kampala",
+      "capacity": 1500
+    },
+    {
+      "node_id": "BWAISE",
+      "name": "Bwaise Flood Zone (Kawempe)",
+      "lat": 0.3547,
+      "lon": 32.5612,
+      "node_type": "incident_zone",
+      "district": "Kampala",
+      "capacity": 0
+    },
+    {
+      "node_id": "NAKAWA",
+      "name": "Nakawa Response Station",
+      "lat": 0.3264,
+      "lon": 32.6164,
+      "node_type": "response_station",
+      "district": "Kampala",
+      "capacity": 0
+    },
+    {
+      "node_id": "MAKINDYE",
+      "name": "Makindye Emergency Shelter",
+      "lat": 0.2804,
+      "lon": 32.5855,
+      "node_type": "shelter",
+      "district": "Kampala",
+      "capacity": 600
+    },
+    {
+      "node_id": "RUBAGA",
+      "name": "Rubaga Hospital & Hub",
+      "lat": 0.3029,
+      "lon": 32.5528,
+      "node_type": "hospital",
+      "district": "Kampala",
+      "capacity": 450
+    },
+    {
+      "node_id": "NAMANVE",
+      "name": "Namanve National Relief Depot",
+      "lat": 0.3489,
+      "lon": 32.6956,
+      "node_type": "supply_depot",
+      "district": "Wakiso",
+      "capacity": 50000
+    },
+    {
+      "node_id": "WAKISO",
+      "name": "Wakiso District Hub",
+      "lat": 0.3987,
+      "lon": 32.4784,
+      "node_type": "town",
+      "district": "Wakiso",
+      "capacity": 200
+    },
+    {
+      "node_id": "ENTEBBE",
+      "name": "Entebbe Grade B Hospital & Airfield",
+      "lat": 0.0512,
+      "lon": 32.4637,
+      "node_type": "hospital",
+      "district": "Wakiso",
+      "capacity": 400
+    },
+    {
+      "node_id": "MUKONO",
+      "name": "Mukono Emergency Station",
+      "lat": 0.3533,
+      "lon": 32.7553,
+      "node_type": "response_station",
+      "district": "Mukono",
+      "capacity": 300
+    },
+    {
+      "node_id": "JINJA",
+      "name": "Jinja Regional Referral Hospital",
+      "lat": 0.4244,
+      "lon": 33.2041,
+      "node_type": "hospital",
+      "district": "Jinja",
+      "capacity": 600
+    },
+    {
+      "node_id": "IGANGA",
+      "name": "Iganga District Town",
+      "lat": 0.6092,
+      "lon": 33.4686,
+      "node_type": "town",
+      "district": "Iganga",
+      "capacity": 200
+    },
+    {
+      "node_id": "TORORO",
+      "name": "Tororo Border Logistics Hub",
+      "lat": 0.6928,
+      "lon": 34.1811,
+      "node_type": "supply_depot",
+      "district": "Tororo",
+      "capacity": 15000
+    },
+    {
+      "node_id": "MBALE",
+      "name": "Mbale Regional Referral Hospital",
+      "lat": 1.0821,
+      "lon": 34.175,
+      "node_type": "hospital",
+      "district": "Mbale",
+      "capacity": 550
+    },
+    {
+      "node_id": "BUDUDA",
+      "name": "Bududa Landslide Zone (Mt. Elgon)",
+      "lat": 1.0124,
+      "lon": 34.3315,
+      "node_type": "incident_zone",
+      "district": "Bududa",
+      "capacity": 0
+    },
+    {
+      "node_id": "SOROTI",
+      "name": "Soroti Emergency Response Hub",
+      "lat": 1.7146,
+      "lon": 33.6111,
+      "node_type": "response_station",
+      "district": "Soroti",
+      "capacity": 400
+    },
+    {
+      "node_id": "LUWERO",
+      "name": "Luwero Town & Shelter",
+      "lat": 0.8492,
+      "lon": 32.4731,
+      "node_type": "shelter",
+      "district": "Luwero",
+      "capacity": 450
+    },
+    {
+      "node_id": "MASINDI",
+      "name": "Masindi Junction",
+      "lat": 1.6744,
+      "lon": 31.715,
+      "node_type": "town",
+      "district": "Masindi",
+      "capacity": 250
+    },
+    {
+      "node_id": "LIRA",
+      "name": "Lira Regional Referral Hospital",
+      "lat": 2.2499,
+      "lon": 32.8998,
+      "node_type": "hospital",
+      "district": "Lira",
+      "capacity": 500
+    },
+    {
+      "node_id": "GULU",
+      "name": "Gulu Regional Referral & Depot",
+      "lat": 2.7724,
+      "lon": 32.2881,
+      "node_type": "supply_depot",
+      "district": "Gulu",
+      "capacity": 20000
+    },
+    {
+      "node_id": "ARUA",
+      "name": "Arua Regional Referral Hospital",
+      "lat": 3.0201,
+      "lon": 30.9111,
+      "node_type": "hospital",
+      "district": "Arua",
+      "capacity": 500
+    },
+    {
+      "node_id": "HOIMA",
+      "name": "Hoima Regional Referral Hospital",
+      "lat": 1.4331,
+      "lon": 31.3524,
+      "node_type": "hospital",
+      "district": "Hoima",
+      "capacity": 400
+    },
+    {
+      "node_id": "MITYANA",
+      "name": "Mityana Highway Town",
+      "lat": 0.4175,
+      "lon": 32.0228,
+      "node_type": "town",
+      "district": "Mityana",
+      "capacity": 200
+    },
+    {
+      "node_id": "FORT_PORTAL",
+      "name": "Fort Portal Regional Referral",
+      "lat": 0.671,
+      "lon": 30.275,
+      "node_type": "hospital",
+      "district": "Kabarole",
+      "capacity": 450
+    },
+    {
+      "node_id": "KASESE",
+      "name": "Kasese Flood Corridor (Nyamwamba)",
+      "lat": 0.1833,
+      "lon": 30.0833,
+      "node_type": "incident_zone",
+      "district": "Kasese",
+      "capacity": 0
+    },
+    {
+      "node_id": "MASAKA",
+      "name": "Masaka Regional Referral Hospital",
+      "lat": -0.3338,
+      "lon": 31.7341,
+      "node_type": "hospital",
+      "district": "Masaka",
+      "capacity": 500
+    },
+    {
+      "node_id": "MBARARA",
+      "name": "Mbarara Regional Referral & Depot",
+      "lat": -0.6072,
+      "lon": 30.6545,
+      "node_type": "supply_depot",
+      "district": "Mbarara",
+      "capacity": 25000
+    },
+    {
+      "node_id": "KABALE",
+      "name": "Kabale Highland Shelter & Hospital",
+      "lat": -1.2486,
+      "lon": 29.9899,
+      "node_type": "shelter",
+      "district": "Kabale",
+      "capacity": 400
+    }
+  ],
+  "edges": [
+    {
+      "source": "KLA_CEN",
+      "target": "MULAGO",
+      "distance_km": 3.28,
+      "speed_limit_kmh": 50.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.35,
+      "flood_risk": 0.15,
+      "variance_factor": 0.1575
+    },
+    {
+      "source": "KLA_CEN",
+      "target": "NAKAWA",
+      "distance_km": 4.8,
+      "speed_limit_kmh": 55.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.3,
+      "flood_risk": 0.1,
+      "variance_factor": 0.145
+    },
+    {
+      "source": "KLA_CEN",
+      "target": "MAKINDYE",
+      "distance_km": 4.39,
+      "speed_limit_kmh": 50.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.25,
+      "flood_risk": 0.15,
+      "variance_factor": 0.1575
+    },
+    {
+      "source": "KLA_CEN",
+      "target": "RUBAGA",
+      "distance_km": 3.9,
+      "speed_limit_kmh": 50.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.25,
+      "flood_risk": 0.1,
+      "variance_factor": 0.145
+    },
+    {
+      "source": "MULAGO",
+      "target": "KLA_CEN",
+      "distance_km": 3.28,
+      "speed_limit_kmh": 50.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.35,
+      "flood_risk": 0.15,
+      "variance_factor": 0.1575
+    },
+    {
+      "source": "MULAGO",
+      "target": "BWAISE",
+      "distance_km": 3.03,
+      "speed_limit_kmh": 40.0,
+      "road_class": "collector",
+      "is_open": true,
+      "congestion_factor": 1.45,
+      "flood_risk": 0.72,
+      "variance_factor": 0.3
+    },
+    {
+      "source": "MULAGO",
+      "target": "NAMANVE",
+      "distance_km": 15.65,
+      "speed_limit_kmh": 60.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.2,
+      "flood_risk": 0.2,
+      "variance_factor": 0.16999999999999998
+    },
+    {
+      "source": "BWAISE",
+      "target": "MULAGO",
+      "distance_km": 3.03,
+      "speed_limit_kmh": 40.0,
+      "road_class": "collector",
+      "is_open": true,
+      "congestion_factor": 1.45,
+      "flood_risk": 0.72,
+      "variance_factor": 0.3
+    },
+    {
+      "source": "BWAISE",
+      "target": "RUBAGA",
+      "distance_km": 7.0,
+      "speed_limit_kmh": 45.0,
+      "road_class": "collector",
+      "is_open": true,
+      "congestion_factor": 1.3,
+      "flood_risk": 0.55,
+      "variance_factor": 0.2575
+    },
+    {
+      "source": "BWAISE",
+      "target": "WAKISO",
+      "distance_km": 12.3,
+      "speed_limit_kmh": 55.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.2,
+      "flood_risk": 0.35,
+      "variance_factor": 0.2075
+    },
+    {
+      "source": "BWAISE",
+      "target": "LUWERO",
+      "distance_km": 64.23,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.15,
+      "flood_risk": 0.2,
+      "variance_factor": 0.16999999999999998
+    },
+    {
+      "source": "NAKAWA",
+      "target": "KLA_CEN",
+      "distance_km": 4.8,
+      "speed_limit_kmh": 55.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.3,
+      "flood_risk": 0.1,
+      "variance_factor": 0.145
+    },
+    {
+      "source": "NAKAWA",
+      "target": "NAMANVE",
+      "distance_km": 10.53,
+      "speed_limit_kmh": 80.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.25,
+      "flood_risk": 0.25,
+      "variance_factor": 0.1825
+    },
+    {
+      "source": "MAKINDYE",
+      "target": "KLA_CEN",
+      "distance_km": 4.39,
+      "speed_limit_kmh": 50.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.25,
+      "flood_risk": 0.15,
+      "variance_factor": 0.1575
+    },
+    {
+      "source": "MAKINDYE",
+      "target": "ENTEBBE",
+      "distance_km": 32.9,
+      "speed_limit_kmh": 95.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.08,
+      "variance_factor": 0.13999999999999999
+    },
+    {
+      "source": "MAKINDYE",
+      "target": "MASAKA",
+      "distance_km": 135.41,
+      "speed_limit_kmh": 90.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.18,
+      "flood_risk": 0.28,
+      "variance_factor": 0.19
+    },
+    {
+      "source": "RUBAGA",
+      "target": "KLA_CEN",
+      "distance_km": 3.9,
+      "speed_limit_kmh": 50.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.25,
+      "flood_risk": 0.1,
+      "variance_factor": 0.145
+    },
+    {
+      "source": "RUBAGA",
+      "target": "BWAISE",
+      "distance_km": 7.0,
+      "speed_limit_kmh": 45.0,
+      "road_class": "collector",
+      "is_open": true,
+      "congestion_factor": 1.3,
+      "flood_risk": 0.55,
+      "variance_factor": 0.2575
+    },
+    {
+      "source": "RUBAGA",
+      "target": "WAKISO",
+      "distance_km": 15.92,
+      "speed_limit_kmh": 55.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.15,
+      "flood_risk": 0.1,
+      "variance_factor": 0.145
+    },
+    {
+      "source": "RUBAGA",
+      "target": "ENTEBBE",
+      "distance_km": 35.03,
+      "speed_limit_kmh": 65.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.2,
+      "flood_risk": 0.12,
+      "variance_factor": 0.15
+    },
+    {
+      "source": "NAMANVE",
+      "target": "NAKAWA",
+      "distance_km": 10.53,
+      "speed_limit_kmh": 80.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.25,
+      "flood_risk": 0.25,
+      "variance_factor": 0.1825
+    },
+    {
+      "source": "NAMANVE",
+      "target": "MULAGO",
+      "distance_km": 15.65,
+      "speed_limit_kmh": 60.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.2,
+      "flood_risk": 0.2,
+      "variance_factor": 0.16999999999999998
+    },
+    {
+      "source": "NAMANVE",
+      "target": "MUKONO",
+      "distance_km": 7.65,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.15,
+      "flood_risk": 0.12,
+      "variance_factor": 0.15
+    },
+    {
+      "source": "WAKISO",
+      "target": "BWAISE",
+      "distance_km": 12.3,
+      "speed_limit_kmh": 55.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.2,
+      "flood_risk": 0.35,
+      "variance_factor": 0.2075
+    },
+    {
+      "source": "WAKISO",
+      "target": "RUBAGA",
+      "distance_km": 15.92,
+      "speed_limit_kmh": 55.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.15,
+      "flood_risk": 0.1,
+      "variance_factor": 0.145
+    },
+    {
+      "source": "WAKISO",
+      "target": "LUWERO",
+      "distance_km": 59.11,
+      "speed_limit_kmh": 70.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.12,
+      "variance_factor": 0.15
+    },
+    {
+      "source": "WAKISO",
+      "target": "MITYANA",
+      "distance_km": 58.31,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.12,
+      "flood_risk": 0.12,
+      "variance_factor": 0.15
+    },
+    {
+      "source": "ENTEBBE",
+      "target": "MAKINDYE",
+      "distance_km": 32.9,
+      "speed_limit_kmh": 95.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.08,
+      "variance_factor": 0.13999999999999999
+    },
+    {
+      "source": "ENTEBBE",
+      "target": "RUBAGA",
+      "distance_km": 35.03,
+      "speed_limit_kmh": 65.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.2,
+      "flood_risk": 0.12,
+      "variance_factor": 0.15
+    },
+    {
+      "source": "ENTEBBE",
+      "target": "MASAKA",
+      "distance_km": 114.66,
+      "speed_limit_kmh": 60.0,
+      "road_class": "collector",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.2,
+      "variance_factor": 0.16999999999999998
+    },
+    {
+      "source": "MUKONO",
+      "target": "NAMANVE",
+      "distance_km": 7.65,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.15,
+      "flood_risk": 0.12,
+      "variance_factor": 0.15
+    },
+    {
+      "source": "MUKONO",
+      "target": "JINJA",
+      "distance_km": 58.61,
+      "speed_limit_kmh": 90.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.15,
+      "flood_risk": 0.18,
+      "variance_factor": 0.16499999999999998
+    },
+    {
+      "source": "JINJA",
+      "target": "MUKONO",
+      "distance_km": 58.61,
+      "speed_limit_kmh": 90.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.15,
+      "flood_risk": 0.18,
+      "variance_factor": 0.16499999999999998
+    },
+    {
+      "source": "JINJA",
+      "target": "IGANGA",
+      "distance_km": 41.26,
+      "speed_limit_kmh": 90.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.12,
+      "variance_factor": 0.15
+    },
+    {
+      "source": "IGANGA",
+      "target": "JINJA",
+      "distance_km": 41.26,
+      "speed_limit_kmh": 90.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.12,
+      "variance_factor": 0.15
+    },
+    {
+      "source": "IGANGA",
+      "target": "TORORO",
+      "distance_km": 92.53,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.15,
+      "variance_factor": 0.1575
+    },
+    {
+      "source": "IGANGA",
+      "target": "MBALE",
+      "distance_km": 113.42,
+      "speed_limit_kmh": 75.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.15,
+      "flood_risk": 0.35,
+      "variance_factor": 0.2075
+    },
+    {
+      "source": "TORORO",
+      "target": "IGANGA",
+      "distance_km": 92.53,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.15,
+      "variance_factor": 0.1575
+    },
+    {
+      "source": "TORORO",
+      "target": "MBALE",
+      "distance_km": 50.22,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.15,
+      "variance_factor": 0.1575
+    },
+    {
+      "source": "MBALE",
+      "target": "IGANGA",
+      "distance_km": 113.42,
+      "speed_limit_kmh": 75.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.15,
+      "flood_risk": 0.35,
+      "variance_factor": 0.2075
+    },
+    {
+      "source": "MBALE",
+      "target": "TORORO",
+      "distance_km": 50.22,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.15,
+      "variance_factor": 0.1575
+    },
+    {
+      "source": "MBALE",
+      "target": "BUDUDA",
+      "distance_km": 25.71,
+      "speed_limit_kmh": 35.0,
+      "road_class": "feeder",
+      "is_open": true,
+      "congestion_factor": 1.25,
+      "flood_risk": 0.78,
+      "variance_factor": 0.315
+    },
+    {
+      "source": "MBALE",
+      "target": "SOROTI",
+      "distance_km": 109.28,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.22,
+      "variance_factor": 0.175
+    },
+    {
+      "source": "BUDUDA",
+      "target": "MBALE",
+      "distance_km": 25.71,
+      "speed_limit_kmh": 35.0,
+      "road_class": "feeder",
+      "is_open": true,
+      "congestion_factor": 1.25,
+      "flood_risk": 0.78,
+      "variance_factor": 0.315
+    },
+    {
+      "source": "SOROTI",
+      "target": "MBALE",
+      "distance_km": 109.28,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.22,
+      "variance_factor": 0.175
+    },
+    {
+      "source": "SOROTI",
+      "target": "LIRA",
+      "distance_km": 116.76,
+      "speed_limit_kmh": 75.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.2,
+      "variance_factor": 0.16999999999999998
+    },
+    {
+      "source": "LUWERO",
+      "target": "BWAISE",
+      "distance_km": 64.23,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.15,
+      "flood_risk": 0.2,
+      "variance_factor": 0.16999999999999998
+    },
+    {
+      "source": "LUWERO",
+      "target": "WAKISO",
+      "distance_km": 59.11,
+      "speed_limit_kmh": 70.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.12,
+      "variance_factor": 0.15
+    },
+    {
+      "source": "LUWERO",
+      "target": "MASINDI",
+      "distance_km": 144.52,
+      "speed_limit_kmh": 90.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.05,
+      "flood_risk": 0.1,
+      "variance_factor": 0.145
+    },
+    {
+      "source": "LUWERO",
+      "target": "LIRA",
+      "distance_km": 192.12,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.18,
+      "variance_factor": 0.16499999999999998
+    },
+    {
+      "source": "MASINDI",
+      "target": "LUWERO",
+      "distance_km": 144.52,
+      "speed_limit_kmh": 90.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.05,
+      "flood_risk": 0.1,
+      "variance_factor": 0.145
+    },
+    {
+      "source": "MASINDI",
+      "target": "GULU",
+      "distance_km": 159.73,
+      "speed_limit_kmh": 95.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.05,
+      "flood_risk": 0.12,
+      "variance_factor": 0.15
+    },
+    {
+      "source": "MASINDI",
+      "target": "HOIMA",
+      "distance_km": 57.13,
+      "speed_limit_kmh": 75.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.12,
+      "variance_factor": 0.15
+    },
+    {
+      "source": "LIRA",
+      "target": "LUWERO",
+      "distance_km": 192.12,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.18,
+      "variance_factor": 0.16499999999999998
+    },
+    {
+      "source": "LIRA",
+      "target": "SOROTI",
+      "distance_km": 116.76,
+      "speed_limit_kmh": 75.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.2,
+      "variance_factor": 0.16999999999999998
+    },
+    {
+      "source": "LIRA",
+      "target": "GULU",
+      "distance_km": 103.71,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.15,
+      "variance_factor": 0.1575
+    },
+    {
+      "source": "GULU",
+      "target": "MASINDI",
+      "distance_km": 159.73,
+      "speed_limit_kmh": 95.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.05,
+      "flood_risk": 0.12,
+      "variance_factor": 0.15
+    },
+    {
+      "source": "GULU",
+      "target": "LIRA",
+      "distance_km": 103.71,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.15,
+      "variance_factor": 0.1575
+    },
+    {
+      "source": "GULU",
+      "target": "ARUA",
+      "distance_km": 186.46,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.22,
+      "variance_factor": 0.175
+    },
+    {
+      "source": "ARUA",
+      "target": "GULU",
+      "distance_km": 186.46,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.22,
+      "variance_factor": 0.175
+    },
+    {
+      "source": "HOIMA",
+      "target": "MASINDI",
+      "distance_km": 57.13,
+      "speed_limit_kmh": 75.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.12,
+      "variance_factor": 0.15
+    },
+    {
+      "source": "HOIMA",
+      "target": "MITYANA",
+      "distance_km": 159.66,
+      "speed_limit_kmh": 75.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.15,
+      "variance_factor": 0.1575
+    },
+    {
+      "source": "HOIMA",
+      "target": "FORT_PORTAL",
+      "distance_km": 179.01,
+      "speed_limit_kmh": 75.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.18,
+      "variance_factor": 0.16499999999999998
+    },
+    {
+      "source": "MITYANA",
+      "target": "WAKISO",
+      "distance_km": 58.31,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.12,
+      "flood_risk": 0.12,
+      "variance_factor": 0.15
+    },
+    {
+      "source": "MITYANA",
+      "target": "HOIMA",
+      "distance_km": 159.66,
+      "speed_limit_kmh": 75.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.15,
+      "variance_factor": 0.1575
+    },
+    {
+      "source": "MITYANA",
+      "target": "FORT_PORTAL",
+      "distance_km": 231.72,
+      "speed_limit_kmh": 90.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.15,
+      "variance_factor": 0.1575
+    },
+    {
+      "source": "FORT_PORTAL",
+      "target": "MITYANA",
+      "distance_km": 231.72,
+      "speed_limit_kmh": 90.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.15,
+      "variance_factor": 0.1575
+    },
+    {
+      "source": "FORT_PORTAL",
+      "target": "HOIMA",
+      "distance_km": 179.01,
+      "speed_limit_kmh": 75.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.18,
+      "variance_factor": 0.16499999999999998
+    },
+    {
+      "source": "FORT_PORTAL",
+      "target": "KASESE",
+      "distance_km": 71.09,
+      "speed_limit_kmh": 70.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.15,
+      "flood_risk": 0.68,
+      "variance_factor": 0.29000000000000004
+    },
+    {
+      "source": "KASESE",
+      "target": "FORT_PORTAL",
+      "distance_km": 71.09,
+      "speed_limit_kmh": 70.0,
+      "road_class": "arterial",
+      "is_open": true,
+      "congestion_factor": 1.15,
+      "flood_risk": 0.68,
+      "variance_factor": 0.29000000000000004
+    },
+    {
+      "source": "KASESE",
+      "target": "MBARARA",
+      "distance_km": 127.97,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.25,
+      "variance_factor": 0.1825
+    },
+    {
+      "source": "KASESE",
+      "target": "KABALE",
+      "distance_km": 207.43,
+      "speed_limit_kmh": 55.0,
+      "road_class": "collector",
+      "is_open": true,
+      "congestion_factor": 1.15,
+      "flood_risk": 0.3,
+      "variance_factor": 0.195
+    },
+    {
+      "source": "MASAKA",
+      "target": "MAKINDYE",
+      "distance_km": 135.41,
+      "speed_limit_kmh": 90.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.18,
+      "flood_risk": 0.28,
+      "variance_factor": 0.19
+    },
+    {
+      "source": "MASAKA",
+      "target": "ENTEBBE",
+      "distance_km": 114.66,
+      "speed_limit_kmh": 60.0,
+      "road_class": "collector",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.2,
+      "variance_factor": 0.16999999999999998
+    },
+    {
+      "source": "MASAKA",
+      "target": "MBARARA",
+      "distance_km": 142.41,
+      "speed_limit_kmh": 95.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.1,
+      "variance_factor": 0.145
+    },
+    {
+      "source": "MBARARA",
+      "target": "MASAKA",
+      "distance_km": 142.41,
+      "speed_limit_kmh": 95.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.08,
+      "flood_risk": 0.1,
+      "variance_factor": 0.145
+    },
+    {
+      "source": "MBARARA",
+      "target": "KASESE",
+      "distance_km": 127.97,
+      "speed_limit_kmh": 85.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.25,
+      "variance_factor": 0.1825
+    },
+    {
+      "source": "MBARARA",
+      "target": "KABALE",
+      "distance_km": 125.29,
+      "speed_limit_kmh": 80.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.22,
+      "variance_factor": 0.175
+    },
+    {
+      "source": "KABALE",
+      "target": "MBARARA",
+      "distance_km": 125.29,
+      "speed_limit_kmh": 80.0,
+      "road_class": "highway",
+      "is_open": true,
+      "congestion_factor": 1.1,
+      "flood_risk": 0.22,
+      "variance_factor": 0.175
+    },
+    {
+      "source": "KABALE",
+      "target": "KASESE",
+      "distance_km": 207.43,
+      "speed_limit_kmh": 55.0,
+      "road_class": "collector",
+      "is_open": true,
+      "congestion_factor": 1.15,
+      "flood_risk": 0.3,
+      "variance_factor": 0.195
+    }
+  ],
+  "incidents": [
+    {
+      "incident_id": "INC-001",
+      "node_id": "BWAISE",
+      "incident_type": "flood",
+      "severity": 9.2,
+      "affected_population": 1800,
+      "vulnerability_index": 0.9,
+      "report_time_min": 5.0,
+      "confidence": 0.95,
+      "required_units": {
+        "rescue_boat": 2,
+        "ambulance": 2,
+        "medical_team": 1
+      },
+      "supply_demand_kg": 650.0,
+      "resolved": false
+    },
+    {
+      "incident_id": "INC-002",
+      "node_id": "BUDUDA",
+      "incident_type": "landslide",
+      "severity": 9.5,
+      "affected_population": 650,
+      "vulnerability_index": 0.88,
+      "report_time_min": 10.0,
+      "confidence": 0.8,
+      "required_units": {
+        "medical_team": 1,
+        "ambulance": 1
+      },
+      "supply_demand_kg": 500.0,
+      "resolved": false
+    },
+    {
+      "incident_id": "INC-003",
+      "node_id": "KASESE",
+      "incident_type": "flood",
+      "severity": 8.6,
+      "affected_population": 1200,
+      "vulnerability_index": 0.82,
+      "report_time_min": 12.0,
+      "confidence": 0.9,
+      "required_units": {
+        "rescue_boat": 1,
+        "ambulance": 1
+      },
+      "supply_demand_kg": 550.0,
+      "resolved": false
+    },
+    {
+      "incident_id": "INC-004",
+      "node_id": "JINJA",
+      "incident_type": "road_accident",
+      "severity": 7.4,
+      "affected_population": 35,
+      "vulnerability_index": 0.45,
+      "report_time_min": 2.0,
+      "confidence": 0.95,
+      "required_units": {
+        "ambulance": 2,
+        "fire_engine": 1
+      },
+      "supply_demand_kg": 120.0,
+      "resolved": false
+    },
+    {
+      "incident_id": "INC-005",
+      "node_id": "NAKAWA",
+      "incident_type": "fire",
+      "severity": 8.0,
+      "affected_population": 140,
+      "vulnerability_index": 0.6,
+      "report_time_min": 8.0,
+      "confidence": 0.92,
+      "required_units": {
+        "fire_engine": 2,
+        "ambulance": 1
+      },
+      "supply_demand_kg": 100.0,
+      "resolved": false
+    },
+    {
+      "incident_id": "INC-006",
+      "node_id": "SOROTI",
+      "incident_type": "disease_outbreak",
+      "severity": null,
+      "affected_population": null,
+      "vulnerability_index": 0.78,
+      "report_time_min": 0.0,
+      "confidence": 0.45,
+      "required_units": {
+        "medical_team": 1,
+        "supply_truck": 1
+      },
+      "supply_demand_kg": 400.0,
+      "resolved": false
+    },
+    {
+      "incident_id": "INC-007",
+      "node_id": "LUWERO",
+      "incident_type": "road_accident",
+      "severity": 5.5,
+      "affected_population": 12,
+      "vulnerability_index": 0.4,
+      "report_time_min": 1.0,
+      "confidence": 0.95,
+      "required_units": {
+        "ambulance": 1
+      },
+      "supply_demand_kg": 50.0,
+      "resolved": false
+    }
+  ],
+  "response_units": [
+    {
+      "unit_id": "AMB-KLA-01",
+      "unit_type": "ambulance",
+      "home_node_id": "MULAGO",
+      "current_node_id": "MULAGO",
+      "capacity_kg": 250.0,
+      "speed_multiplier": 1.15,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    },
+    {
+      "unit_id": "AMB-KLA-02",
+      "unit_type": "ambulance",
+      "home_node_id": "RUBAGA",
+      "current_node_id": "RUBAGA",
+      "capacity_kg": 250.0,
+      "speed_multiplier": 1.15,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    },
+    {
+      "unit_id": "AMB-KLA-03",
+      "unit_type": "ambulance",
+      "home_node_id": "KLA_CEN",
+      "current_node_id": "KLA_CEN",
+      "capacity_kg": 250.0,
+      "speed_multiplier": 1.15,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    },
+    {
+      "unit_id": "AMB-ENT-01",
+      "unit_type": "ambulance",
+      "home_node_id": "ENTEBBE",
+      "current_node_id": "ENTEBBE",
+      "capacity_kg": 250.0,
+      "speed_multiplier": 1.15,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    },
+    {
+      "unit_id": "AMB-JNJ-01",
+      "unit_type": "ambulance",
+      "home_node_id": "JINJA",
+      "current_node_id": "JINJA",
+      "capacity_kg": 250.0,
+      "speed_multiplier": 1.1,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    },
+    {
+      "unit_id": "AMB-MBL-01",
+      "unit_type": "ambulance",
+      "home_node_id": "MBALE",
+      "current_node_id": "MBALE",
+      "capacity_kg": 250.0,
+      "speed_multiplier": 1.1,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    },
+    {
+      "unit_id": "AMB-FPT-01",
+      "unit_type": "ambulance",
+      "home_node_id": "FORT_PORTAL",
+      "current_node_id": "FORT_PORTAL",
+      "capacity_kg": 250.0,
+      "speed_multiplier": 1.1,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    },
+    {
+      "unit_id": "FIR-KLA-01",
+      "unit_type": "fire_engine",
+      "home_node_id": "NAKAWA",
+      "current_node_id": "NAKAWA",
+      "capacity_kg": 400.0,
+      "speed_multiplier": 1.05,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    },
+    {
+      "unit_id": "FIR-KLA-02",
+      "unit_type": "fire_engine",
+      "home_node_id": "KLA_CEN",
+      "current_node_id": "KLA_CEN",
+      "capacity_kg": 400.0,
+      "speed_multiplier": 1.05,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    },
+    {
+      "unit_id": "FIR-MKN-01",
+      "unit_type": "fire_engine",
+      "home_node_id": "MUKONO",
+      "current_node_id": "MUKONO",
+      "capacity_kg": 400.0,
+      "speed_multiplier": 1.05,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    },
+    {
+      "unit_id": "BOT-KLA-01",
+      "unit_type": "rescue_boat",
+      "home_node_id": "NAMANVE",
+      "current_node_id": "NAMANVE",
+      "capacity_kg": 600.0,
+      "speed_multiplier": 0.95,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    },
+    {
+      "unit_id": "BOT-ENT-01",
+      "unit_type": "rescue_boat",
+      "home_node_id": "ENTEBBE",
+      "current_node_id": "ENTEBBE",
+      "capacity_kg": 600.0,
+      "speed_multiplier": 0.95,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    },
+    {
+      "unit_id": "BOT-MBR-01",
+      "unit_type": "rescue_boat",
+      "home_node_id": "MBARARA",
+      "current_node_id": "MBARARA",
+      "capacity_kg": 600.0,
+      "speed_multiplier": 0.95,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    },
+    {
+      "unit_id": "MED-MUL-01",
+      "unit_type": "medical_team",
+      "home_node_id": "MULAGO",
+      "current_node_id": "MULAGO",
+      "capacity_kg": 350.0,
+      "speed_multiplier": 1.05,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    },
+    {
+      "unit_id": "MED-MBL-01",
+      "unit_type": "medical_team",
+      "home_node_id": "MBALE",
+      "current_node_id": "MBALE",
+      "capacity_kg": 350.0,
+      "speed_multiplier": 1.05,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    },
+    {
+      "unit_id": "MED-SRT-01",
+      "unit_type": "medical_team",
+      "home_node_id": "SOROTI",
+      "current_node_id": "SOROTI",
+      "capacity_kg": 350.0,
+      "speed_multiplier": 1.05,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    },
+    {
+      "unit_id": "TRK-NAM-01",
+      "unit_type": "supply_truck",
+      "home_node_id": "NAMANVE",
+      "current_node_id": "NAMANVE",
+      "capacity_kg": 1000.0,
+      "speed_multiplier": 0.9,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    },
+    {
+      "unit_id": "TRK-TOR-01",
+      "unit_type": "supply_truck",
+      "home_node_id": "TORORO",
+      "current_node_id": "TORORO",
+      "capacity_kg": 1000.0,
+      "speed_multiplier": 0.9,
+      "available": true,
+      "assigned_incident_id": null,
+      "available_at_min": 0.0
+    }
+  ],
+  "supply_catalog": [
+    {
+      "item_id": "SUP-01",
+      "name": "Trauma & Surgical Field Kit",
+      "weight_kg": 85,
+      "utility_score": 190
+    },
+    {
+      "item_id": "SUP-02",
+      "name": "Cholera & Waterborne ORS Pack",
+      "weight_kg": 60,
+      "utility_score": 155
+    },
+    {
+      "item_id": "SUP-03",
+      "name": "Portable Water Purification Unit",
+      "weight_kg": 140,
+      "utility_score": 290
+    },
+    {
+      "item_id": "SUP-04",
+      "name": "Emergency Obstetric & Maternal Kit",
+      "weight_kg": 55,
+      "utility_score": 145
+    },
+    {
+      "item_id": "SUP-05",
+      "name": "Solar Satellite Radio & Repeater",
+      "weight_kg": 35,
+      "utility_score": 110
+    },
+    {
+      "item_id": "SUP-06",
+      "name": "High-Energy Therapeutic Food (Plumpy'Nut)",
+      "weight_kg": 180,
+      "utility_score": 260
+    },
+    {
+      "item_id": "SUP-07",
+      "name": "Family Emergency Shelter Tarpaulins (x20)",
+      "weight_kg": 210,
+      "utility_score": 275
+    },
+    {
+      "item_id": "SUP-08",
+      "name": "Mosquito Nets & Malaria Rapid Tests",
+      "weight_kg": 75,
+      "utility_score": 150
+    },
+    {
+      "item_id": "SUP-09",
+      "name": "Portable Generator & Floodlights",
+      "weight_kg": 240,
+      "utility_score": 250
+    },
+    {
+      "item_id": "SUP-10",
+      "name": "Hydraulic Rescue & Extrication Tools",
+      "weight_kg": 160,
+      "utility_score": 285
+    },
+    {
+      "item_id": "SUP-11",
+      "name": "Cold-Chain Vaccine Carrier Box",
+      "weight_kg": 45,
+      "utility_score": 130
+    },
+    {
+      "item_id": "SUP-12",
+      "name": "Blankets & Hygiene Kits (x50)",
+      "weight_kg": 190,
+      "utility_score": 210
+    }
+  ]
+}
